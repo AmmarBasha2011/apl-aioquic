@@ -1,20 +1,20 @@
 {
-  "name": "aioquic",
-  "package": "aioquic",
-  "version": "1.0.0",
-  "title": "مكتبة aioquic — مكتبة aioquic للغة APL للغة APL",
-  "description": "مكتبة aioquic للغة APL. كلمات عربية للغة APL تلف حزمة aioquic.",
-  "entry": "aioquic_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "aioquic"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "aioquic"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-aioquic"
+ "name": "aioquic",
+ "package": "aioquic",
+ "version": "1.0.0",
+ "title": "مكتبة aioquic للغة APL",
+ "description": "مكتبة aioquic للغة APL. كلمات عربية للغة APL تلف حزمة aioquic.",
+ "entry": "aioquic_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "aioquic"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "aioquic"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-aioquic"
 }
